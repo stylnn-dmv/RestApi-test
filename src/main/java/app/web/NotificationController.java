@@ -43,6 +43,7 @@ public class NotificationController {
     @DeleteMapping
     public ResponseEntity<Void> deleteAll(@RequestParam String userId) {
         notificationService.deleteAll(userId);
+        return ResponseEntity.status(HttpStatus.ACCEPTED).build();
     }
 
 
