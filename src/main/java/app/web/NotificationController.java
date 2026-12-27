@@ -38,8 +38,6 @@ public class NotificationController {
         notificationService.retryFailed(userId);
         return ResponseEntity.status(HttpStatus.ACCEPTED).build();
     }
-
-
     @DeleteMapping
     public ResponseEntity<Void> deleteAll(@RequestParam String userId) {
         notificationService.deleteAll(userId);
